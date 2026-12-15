@@ -8,6 +8,18 @@ export type SiteVersion = {
 
 export const SITE_VERSIONS: SiteVersion[] = [
   {
+    version: "1.6",
+    date: "15 December 2026",
+    title: "Project 18 construction-led forecast",
+    changes: [
+      "Moved the Project 18 lead-ship horizon from a mid-2040s service band to 2038–43, reflecting a modelled construction start around 2030.",
+      "Kept the date explicitly modelled: the reported approval path and RFP timing have not been confirmed by an official programme schedule.",
+    ],
+    sources: [
+      { label: "IDRW · P18 design and approval-path report, 27 Oct 2026", url: "https://idrw.org/project-18-navy-confirms-design-ready-clearance-expected-soon/" },
+    ],
+  },
+  {
     version: "1.5",
     date: "15 December 2026",
     title: "December programme update",
