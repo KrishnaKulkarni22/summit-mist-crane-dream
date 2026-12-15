@@ -177,14 +177,17 @@ export const PROGRAMMES: Programme[] = [
       { when: "16 Sep 2026", text: "RFP issued to Category A yards: MDL, GRSE, GSL, CSL. Seven next-generation frigates. The older “RFP in the first half of 2027” line is dead." },
       { when: "19 Oct 2026", text: "The Vice Chief of the Naval Staff confirmed that responses to the next-generation frigate RFP are awaited. The procurement is still at the bidding stage." },
       { when: "26 Nov 2026 · reported", text: "ETDefence described P17B as in final bidding under a two-yard model, with L1 selection reported for March 2027 and a target contract in March 2028. Those are attributed targets, not an award." },
+      { when: "UNICORN mast · reported", text: "The Navy Chief said the service is pursuing an initial eight Japanese-designed UNICORN integrated communications masts through BEL, with a case hoped to conclude in early 2027. Reporting identifies the seven P17B frigates as likely first recipients, with an eighth system potentially for test or reserve; neither allocation nor fit is yet a signed P17B specification." },
       { when: "Model", text: "The reported March 2028 contract target is later than the earlier late-2027 hope. The Navy has not published a binding award timetable." },
       { when: "2029–30", text: "First steel, using three years from RFP as the average. Design freeze and long-lead items sit in the gap." },
       { when: "2035–37", text: "Lead ship. P17A check: contract Feb 2015, Nilgiri delivered Dec 2024. Follow-on build time fell from about 93 months toward 80. Seven hulls at a 12–18 month drumbeat close near 2041–43." },
     ],
-    note: "Follow-on to the Nilgiri class. More cells, better signature, strike plus area air defence plus ASW, in the public description. Foreign content in weapons and sensors can still stall an Indian hull.",
+    note: "Follow-on to the Nilgiri class. More cells, better signature, strike plus area air defence plus ASW, in the public description. The UNICORN integrated mast is a likely fit in reporting, not a confirmed P17B contractual item. Foreign content in weapons and sensors can still stall an Indian hull.",
     sources: [
       { label: "Business Standard · VCNS briefing, 19 Oct 2026", url: "https://www.business-standard.com/amp/external-affairs-defence-security/news/naval-platforms-worth-2-41-trn-accorded-aon-rfp-out-for-four-lpds-vcns-126101900918_1.html" },
       { label: "ETDefence · P17B final bidding, 26 Nov 2026", url: "https://defence.economictimes.indiatimes.com/news/military-systems/indian-navy-advances-7-stealth-frigate-plan-to-final-bids/136185308?frmsrc=amp_news" },
+      { label: "Naval News · UNICORN mast report, Dec 2026", url: "https://www.navalnews.com/news-naval/2026/12/indian-navy-unicorn-masts-rules-out-mogami-frigates" },
+      { label: "PIB · India–Japan UNICORN co-development MoI, 15 Nov 2024", url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2073843&lang=2&reg=48" },
     ],
   },
   {
