@@ -8,6 +8,25 @@ export type SiteVersion = {
 
 export const SITE_VERSIONS: SiteVersion[] = [
   {
+    version: "1.5",
+    date: "15 December 2026",
+    title: "December programme update",
+    changes: [
+      "Recorded completion of all seven P17A deliveries. Six are commissioned; Vindhyagiri was delivered on 27 November and awaits commissioning.",
+      "Moved P17B from bids awaited to reported final bidding, while retaining its delivery range as a model until award.",
+      "Added reported Project 18 design and approval-path detail, including the 13,000–14,000-tonne source claim.",
+      "Added the reported NGC LM2500 procurement and its supplier-side 2029–33 planning window; it is not a ship-delivery schedule.",
+      "Recorded the reported status of two Project 77 SSNs in construction and added the unapproved, reported six-boat Arihant-derived SSGN concept.",
+    ],
+    sources: [
+      { label: "PIB · final P17A delivery, 27 Nov 2026", url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342700&lang=1&reg=3" },
+      { label: "ETDefence · P17B final bidding, 26 Nov 2026", url: "https://defence.economictimes.indiatimes.com/news/military-systems/indian-navy-advances-7-stealth-frigate-plan-to-final-bids/136185308?frmsrc=amp_news" },
+      { label: "IDRW · P18 design and approval path, 27 Oct 2026", url: "https://idrw.org/project-18-navy-confirms-design-ready-clearance-expected-soon/" },
+      { label: "IDRW · NGC LM2500 procurement, Nov 2026", url: "https://idrw.org/grse-lm2500-gas-turbine-next-generation-corvette/" },
+      { label: "IDRW · Arihant-derived SSGN report, 12 Dec 2026", url: "https://idrw.org/indian-navy-six-arihant-derived-ssgn-submarines-ssn-programme/" },
+    ],
+  },
+  {
     version: "1.4",
     date: "2 November 2026",
     title: "Programme status updates",
