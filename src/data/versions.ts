@@ -8,6 +8,19 @@ export type SiteVersion = {
 
 export const SITE_VERSIONS: SiteVersion[] = [
   {
+    version: "1.7",
+    date: "15 December 2026",
+    title: "P17B UNICORN mast reporting",
+    changes: [
+      "Added the reported UNICORN integrated-mast path to P17B, while distinguishing the Navy’s proposed eight-mast case from a confirmed ship-fit contract.",
+      "The seven P17B frigates are recorded as likely first recipients in reporting; the eighth mast may be a test or reserve system.",
+    ],
+    sources: [
+      { label: "Naval News · UNICORN mast report, Dec 2026", url: "https://www.navalnews.com/news-naval/2026/12/indian-navy-unicorn-masts-rules-out-mogami-frigates" },
+      { label: "PIB · India–Japan UNICORN co-development MoI, 15 Nov 2024", url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2073843&lang=2&reg=48" },
+    ],
+  },
+  {
     version: "1.6",
     date: "15 December 2026",
     title: "Project 18 construction-led forecast",
