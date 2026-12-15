@@ -8,6 +8,23 @@ export type SiteVersion = {
 
 export const SITE_VERSIONS: SiteVersion[] = [
   {
+    version: "1.8",
+    date: "15 December 2026",
+    title: "ASW shallow-water craft measured",
+    changes: [
+      "Replaced the broad ASW-SWC yard summary with a 16-craft split: seven commissioned, two delivered awaiting commissioning, and seven still in build.",
+      "Added individual rows for the seven commissioned Arnala- and Mahe-class craft, plus Amini and Ashank, both delivered in November.",
+    ],
+    sources: [
+      { label: "PIB · INS Anjadip commissioned, 27 Feb 2026", url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2233666&lang=2&reg=48" },
+      { label: "PIB · INS Agray commissioned, 21 Jun 2026", url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2276104&lang=1&reg=3" },
+      { label: "PIB · INS Malvan commissioned, 22 Jul 2026", url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287788&lang=2&reg=48" },
+      { label: "PIB · INS Mangrol commissioned, 12 Oct 2026", url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2322494&lang=1&reg=3" },
+      { label: "Indian Navy · Amini delivery, 5 Nov 2026", url: "https://indiannavy.gov.in/content/indigenous-anti-submarine-warfare-shallow-watercraft-asw-swc-built-garden-reach" },
+      { label: "Indian Navy · Ashank delivery, 23 Nov 2026", url: "https://indiannavy.gov.in/content/delivery-anti-submarine-warfare-shallow-water-craft-ashank-yard-3036" },
+    ],
+  },
+  {
     version: "1.7",
     date: "15 December 2026",
     title: "P17B UNICORN mast reporting",
